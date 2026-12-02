@@ -102,7 +102,7 @@
 
   function update() {
     const d = $("date").value.replaceAll("-", "/"); // YYYY/MM/DD
-    const url = `${$("center").value}&D=${d}&PT=${document.querySelector('input[name="place"]:checked').value}&D2=${document.querySelector('input[name="slot"]:checked').value}`;
+    const url = `${$("center").value}&D=${d}&PT=${document.querySelector('input[name="place"]:checked').value}&D2=${document.querySelector('input[name="slot"]:checked').value}&openExternalBrowser=1`;
     $("link").textContent = url;
     $("link").href = url;
     $("open").href = url;
